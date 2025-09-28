@@ -1,0 +1,59 @@
+[2025-09-28 11:41:18,082] 15 root - INFO - Similarity matrix loaded successfully
+[2025-09-28 11:41:18,082] 19 root - INFO - Data ingestion started
+[2025-09-28 11:41:18,082] 21 root - INFO - Reading the data from the respective source
+[2025-09-28 11:41:18,396] 24 root - INFO - Data reading completed
+[2025-09-28 11:41:18,397] 26 root - INFO - Merging the data based on title feature
+[2025-09-28 11:41:18,837] 31 root - INFO - Raw data saved in artifacts
+[2025-09-28 11:41:19,127] 21 root - INFO - Movie data loaded successfully from artifacts/data_ingestion/raw.csv
+[2025-09-28 11:41:19,336] 40 root - INFO - Received movie for recommendation: The Jungle Book
+[2025-09-28 11:41:19,339] 81 root - INFO - Fetching poster for movie: The Jungle Book 2
+[2025-09-28 11:41:19,870] 88 root - INFO - Poster fetched successfully for 'The Jungle Book 2'
+[2025-09-28 11:41:19,870] 81 root - INFO - Fetching poster for movie: The Protector
+[2025-09-28 11:41:20,387] 88 root - INFO - Poster fetched successfully for 'The Protector'
+[2025-09-28 11:41:20,387] 81 root - INFO - Fetching poster for movie: Roar
+[2025-09-28 11:41:21,043] 88 root - INFO - Poster fetched successfully for 'Roar'
+[2025-09-28 11:41:21,044] 81 root - INFO - Fetching poster for movie: Two Brothers
+[2025-09-28 11:41:21,789] 88 root - INFO - Poster fetched successfully for 'Two Brothers'
+[2025-09-28 11:41:21,790] 81 root - INFO - Fetching poster for movie: Open Season
+[2025-09-28 11:41:22,258] 88 root - INFO - Poster fetched successfully for 'Open Season'
+[2025-09-28 11:41:22,258] 52 root - INFO - Top 5 recommendations for 'The Jungle Book': ['The Jungle Book 2', 'The Protector', 'Roar', 'Two Brothers', 'Open Season']
+[2025-09-28 11:41:22,258] 50 root - INFO - Recommendations for 'The Jungle Book': ['The Jungle Book 2', 'The Protector', 'Roar', 'Two Brothers', 'Open Season']
+[2025-09-28 11:41:36,336] 40 root - INFO - Received movie for recommendation: Batman Begins
+[2025-09-28 11:41:36,341] 81 root - INFO - Fetching poster for movie: The Dark Knight
+[2025-09-28 11:41:36,913] 88 root - INFO - Poster fetched successfully for 'The Dark Knight'
+[2025-09-28 11:41:36,914] 81 root - INFO - Fetching poster for movie: The Dark Knight Rises
+[2025-09-28 11:41:37,385] 88 root - INFO - Poster fetched successfully for 'The Dark Knight Rises'
+[2025-09-28 11:41:37,386] 81 root - INFO - Fetching poster for movie: Batman
+[2025-09-28 11:41:37,850] 88 root - INFO - Poster fetched successfully for 'Batman'
+[2025-09-28 11:41:37,851] 81 root - INFO - Fetching poster for movie: Batman Returns
+[2025-09-28 11:41:39,132] 88 root - INFO - Poster fetched successfully for 'Batman Returns'
+[2025-09-28 11:41:39,133] 81 root - INFO - Fetching poster for movie: Batman Forever
+[2025-09-28 11:41:39,558] 88 root - INFO - Poster fetched successfully for 'Batman Forever'
+[2025-09-28 11:41:39,558] 52 root - INFO - Top 5 recommendations for 'Batman Begins': ['The Dark Knight', 'The Dark Knight Rises', 'Batman', 'Batman Returns', 'Batman Forever']
+[2025-09-28 11:41:39,558] 50 root - INFO - Recommendations for 'Batman Begins': ['The Dark Knight', 'The Dark Knight Rises', 'Batman', 'Batman Returns', 'Batman Forever']
+[2025-09-28 11:41:44,984] 40 root - INFO - Received movie for recommendation: The Haunted Mansion
+[2025-09-28 11:41:44,987] 81 root - INFO - Fetching poster for movie: Ghosts of Mississippi
+[2025-09-28 11:41:45,469] 88 root - INFO - Poster fetched successfully for 'Ghosts of Mississippi'
+[2025-09-28 11:41:45,470] 81 root - INFO - Fetching poster for movie: The Roommate
+[2025-09-28 11:41:45,937] 88 root - INFO - Poster fetched successfully for 'The Roommate'
+[2025-09-28 11:41:45,938] 81 root - INFO - Fetching poster for movie: Casper
+[2025-09-28 11:41:46,407] 88 root - INFO - Poster fetched successfully for 'Casper'
+[2025-09-28 11:41:46,408] 81 root - INFO - Fetching poster for movie: Serving Sara
+[2025-09-28 11:41:46,869] 88 root - INFO - Poster fetched successfully for 'Serving Sara'
+[2025-09-28 11:41:46,870] 81 root - INFO - Fetching poster for movie: Stuart Little
+[2025-09-28 11:41:47,336] 88 root - INFO - Poster fetched successfully for 'Stuart Little'
+[2025-09-28 11:41:47,336] 52 root - INFO - Top 5 recommendations for 'The Haunted Mansion': ['Ghosts of Mississippi', 'The Roommate', 'Casper', 'Serving Sara', 'Stuart Little']
+[2025-09-28 11:41:47,336] 50 root - INFO - Recommendations for 'The Haunted Mansion': ['Ghosts of Mississippi', 'The Roommate', 'Casper', 'Serving Sara', 'Stuart Little']
+[2025-09-28 11:41:53,801] 40 root - INFO - Received movie for recommendation: Runaway Bride
+[2025-09-28 11:41:53,804] 81 root - INFO - Fetching poster for movie: Raising Helen
+[2025-09-28 11:41:54,336] 88 root - INFO - Poster fetched successfully for 'Raising Helen'
+[2025-09-28 11:41:54,336] 81 root - INFO - Fetching poster for movie: Three Men and a Baby
+[2025-09-28 11:41:54,801] 88 root - INFO - Poster fetched successfully for 'Three Men and a Baby'
+[2025-09-28 11:41:54,801] 81 root - INFO - Fetching poster for movie: What's Love Got to Do with It
+[2025-09-28 11:41:55,268] 88 root - INFO - Poster fetched successfully for 'What's Love Got to Do with It'
+[2025-09-28 11:41:55,269] 81 root - INFO - Fetching poster for movie: Keeping Up with the Steins
+[2025-09-28 11:41:55,697] 88 root - INFO - Poster fetched successfully for 'Keeping Up with the Steins'
+[2025-09-28 11:41:55,698] 81 root - INFO - Fetching poster for movie: The Princess Diaries 2: Royal Engagement
+[2025-09-28 11:41:56,202] 88 root - INFO - Poster fetched successfully for 'The Princess Diaries 2: Royal Engagement'
+[2025-09-28 11:41:56,203] 52 root - INFO - Top 5 recommendations for 'Runaway Bride': ['Raising Helen', 'Three Men and a Baby', "What's Love Got to Do with It", 'Keeping Up with the Steins', 'The Princess Diaries 2: Royal Engagement']
+[2025-09-28 11:41:56,203] 50 root - INFO - Recommendations for 'Runaway Bride': ['Raising Helen', 'Three Men and a Baby', "What's Love Got to Do with It", 'Keeping Up with the Steins', 'The Princess Diaries 2: Royal Engagement']

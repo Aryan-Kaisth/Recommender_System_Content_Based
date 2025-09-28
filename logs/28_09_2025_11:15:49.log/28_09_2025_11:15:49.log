@@ -1,0 +1,8 @@
+[2025-09-28 11:15:50,902] 14 root - INFO - Similarity matrix loaded successfully
+[2025-09-28 11:15:50,902] 19 root - INFO - Data ingestion started
+[2025-09-28 11:15:50,902] 21 root - INFO - Reading the data from the respective source
+[2025-09-28 11:15:51,220] 24 root - INFO - Data reading completed
+[2025-09-28 11:15:51,220] 26 root - INFO - Merging the data based on title feature
+[2025-09-28 11:15:51,662] 31 root - INFO - Raw data saved in artifacts
+[2025-09-28 11:15:51,977] 20 root - INFO - Movie data loaded successfully from artifacts/data_ingestion/raw.csv
+[2025-09-28 11:15:51,980] 43 root - INFO - Top 5 recommendations for 'Batman': ['Batman', 'Batman', 'Batman & Robin', 'Batman Returns', 'Batman Forever']

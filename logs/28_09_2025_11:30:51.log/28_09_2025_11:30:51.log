@@ -1,0 +1,20 @@
+[2025-09-28 11:30:51,715] 15 root - INFO - Similarity matrix loaded successfully
+[2025-09-28 11:30:51,715] 19 root - INFO - Data ingestion started
+[2025-09-28 11:30:51,715] 21 root - INFO - Reading the data from the respective source
+[2025-09-28 11:30:52,026] 24 root - INFO - Data reading completed
+[2025-09-28 11:30:52,026] 26 root - INFO - Merging the data based on title feature
+[2025-09-28 11:30:52,461] 31 root - INFO - Raw data saved in artifacts
+[2025-09-28 11:30:52,754] 21 root - INFO - Movie data loaded successfully from artifacts/data_ingestion/raw.csv
+[2025-09-28 11:31:04,841] 35 root - INFO - Received movie for recommendation: Harry Potter and the Half-Blood Prince
+[2025-09-28 11:31:04,843] 81 root - INFO - Fetching poster for movie: Harry Potter and the Order of the Phoenix
+[2025-09-28 11:31:05,466] 88 root - INFO - Poster fetched successfully for 'Harry Potter and the Order of the Phoenix'
+[2025-09-28 11:31:05,467] 81 root - INFO - Fetching poster for movie: Harry Potter and the Goblet of Fire
+[2025-09-28 11:31:06,116] 88 root - INFO - Poster fetched successfully for 'Harry Potter and the Goblet of Fire'
+[2025-09-28 11:31:06,118] 81 root - INFO - Fetching poster for movie: Harry Potter and the Prisoner of Azkaban
+[2025-09-28 11:31:06,598] 88 root - INFO - Poster fetched successfully for 'Harry Potter and the Prisoner of Azkaban'
+[2025-09-28 11:31:06,598] 81 root - INFO - Fetching poster for movie: Harry Potter and the Chamber of Secrets
+[2025-09-28 11:31:07,217] 88 root - INFO - Poster fetched successfully for 'Harry Potter and the Chamber of Secrets'
+[2025-09-28 11:31:07,218] 81 root - INFO - Fetching poster for movie: Harry Potter and the Philosopher's Stone
+[2025-09-28 11:31:08,034] 88 root - INFO - Poster fetched successfully for 'Harry Potter and the Philosopher's Stone'
+[2025-09-28 11:31:08,035] 52 root - INFO - Top 5 recommendations for 'Harry Potter and the Half-Blood Prince': ['Harry Potter and the Order of the Phoenix', 'Harry Potter and the Goblet of Fire', 'Harry Potter and the Prisoner of Azkaban', 'Harry Potter and the Chamber of Secrets', "Harry Potter and the Philosopher's Stone"]
+[2025-09-28 11:31:08,035] 46 root - INFO - Recommendations for 'Harry Potter and the Half-Blood Prince': ['Harry Potter and the Order of the Phoenix', 'Harry Potter and the Goblet of Fire', 'Harry Potter and the Prisoner of Azkaban', 'Harry Potter and the Chamber of Secrets', "Harry Potter and the Philosopher's Stone"]

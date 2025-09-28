@@ -1,0 +1,18 @@
+[2025-09-28 11:20:44,552] 15 root - INFO - Similarity matrix loaded successfully
+[2025-09-28 11:20:44,552] 19 root - INFO - Data ingestion started
+[2025-09-28 11:20:44,552] 21 root - INFO - Reading the data from the respective source
+[2025-09-28 11:20:44,857] 24 root - INFO - Data reading completed
+[2025-09-28 11:20:44,857] 26 root - INFO - Merging the data based on title feature
+[2025-09-28 11:20:45,274] 31 root - INFO - Raw data saved in artifacts
+[2025-09-28 11:20:45,562] 21 root - INFO - Movie data loaded successfully from artifacts/data_ingestion/raw.csv
+[2025-09-28 11:20:45,564] 81 root - INFO - Fetching poster for movie: Batman
+[2025-09-28 11:20:47,331] 88 root - INFO - Poster fetched successfully for 'Batman'
+[2025-09-28 11:20:47,332] 81 root - INFO - Fetching poster for movie: Batman
+[2025-09-28 11:20:47,745] 88 root - INFO - Poster fetched successfully for 'Batman'
+[2025-09-28 11:20:47,746] 81 root - INFO - Fetching poster for movie: Batman & Robin
+[2025-09-28 11:20:48,264] 88 root - INFO - Poster fetched successfully for 'Batman & Robin'
+[2025-09-28 11:20:48,265] 81 root - INFO - Fetching poster for movie: Batman Returns
+[2025-09-28 11:20:48,908] 88 root - INFO - Poster fetched successfully for 'Batman Returns'
+[2025-09-28 11:20:48,909] 81 root - INFO - Fetching poster for movie: Batman Forever
+[2025-09-28 11:20:49,365] 88 root - INFO - Poster fetched successfully for 'Batman Forever'
+[2025-09-28 11:20:49,366] 52 root - INFO - Top 5 recommendations for 'Batman': ['Batman', 'Batman', 'Batman & Robin', 'Batman Returns', 'Batman Forever']

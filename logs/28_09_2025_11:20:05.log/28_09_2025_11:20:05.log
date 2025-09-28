@@ -1,0 +1,10 @@
+[2025-09-28 11:20:05,705] 15 root - INFO - Similarity matrix loaded successfully
+[2025-09-28 11:20:05,705] 19 root - INFO - Data ingestion started
+[2025-09-28 11:20:05,705] 21 root - INFO - Reading the data from the respective source
+[2025-09-28 11:20:06,006] 24 root - INFO - Data reading completed
+[2025-09-28 11:20:06,006] 26 root - INFO - Merging the data based on title feature
+[2025-09-28 11:20:06,434] 31 root - INFO - Raw data saved in artifacts
+[2025-09-28 11:20:06,724] 21 root - INFO - Movie data loaded successfully from artifacts/data_ingestion/raw.csv
+[2025-09-28 11:20:06,726] 81 root - INFO - Fetching poster for movie: Batman
+[2025-09-28 11:20:07,421] 95 root - ERROR - Error fetching poster for 'Batman': 401 Client Error: Unauthorized for url: http://www.omdbapi.com/?t=Batman&apikey=9fe836a5
+[2025-09-28 11:20:07,421] 56 root - ERROR - Recommendation failed

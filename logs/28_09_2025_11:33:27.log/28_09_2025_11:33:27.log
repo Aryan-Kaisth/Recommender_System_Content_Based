@@ -1,0 +1,72 @@
+[2025-09-28 11:33:29,047] 15 root - INFO - Similarity matrix loaded successfully
+[2025-09-28 11:33:29,047] 19 root - INFO - Data ingestion started
+[2025-09-28 11:33:29,047] 21 root - INFO - Reading the data from the respective source
+[2025-09-28 11:33:29,376] 24 root - INFO - Data reading completed
+[2025-09-28 11:33:29,376] 26 root - INFO - Merging the data based on title feature
+[2025-09-28 11:33:29,812] 31 root - INFO - Raw data saved in artifacts
+[2025-09-28 11:33:30,127] 21 root - INFO - Movie data loaded successfully from artifacts/data_ingestion/raw.csv
+[2025-09-28 11:33:42,382] 35 root - INFO - Received movie for recommendation: Transformers: Revenge of the Fallen
+[2025-09-28 11:33:42,385] 81 root - INFO - Fetching poster for movie: Transformers
+[2025-09-28 11:33:43,188] 88 root - INFO - Poster fetched successfully for 'Transformers'
+[2025-09-28 11:33:43,188] 81 root - INFO - Fetching poster for movie: Transformers: Dark of the Moon
+[2025-09-28 11:33:43,658] 88 root - INFO - Poster fetched successfully for 'Transformers: Dark of the Moon'
+[2025-09-28 11:33:43,658] 81 root - INFO - Fetching poster for movie: Transformers: Age of Extinction
+[2025-09-28 11:33:44,117] 88 root - INFO - Poster fetched successfully for 'Transformers: Age of Extinction'
+[2025-09-28 11:33:44,117] 81 root - INFO - Fetching poster for movie: The Helix... Loaded
+[2025-09-28 11:33:44,746] 88 root - INFO - Poster fetched successfully for 'The Helix... Loaded'
+[2025-09-28 11:33:44,747] 81 root - INFO - Fetching poster for movie: Big Hero 6
+[2025-09-28 11:33:45,111] 88 root - INFO - Poster fetched successfully for 'Big Hero 6'
+[2025-09-28 11:33:45,112] 52 root - INFO - Top 5 recommendations for 'Transformers: Revenge of the Fallen': ['Transformers', 'Transformers: Dark of the Moon', 'Transformers: Age of Extinction', 'The Helix... Loaded', 'Big Hero 6']
+[2025-09-28 11:33:45,112] 46 root - INFO - Recommendations for 'Transformers: Revenge of the Fallen': ['Transformers', 'Transformers: Dark of the Moon', 'Transformers: Age of Extinction', 'The Helix... Loaded', 'Big Hero 6']
+[2025-09-28 11:33:53,855] 35 root - INFO - Received movie for recommendation: Iron Man 3
+[2025-09-28 11:33:53,858] 81 root - INFO - Fetching poster for movie: Iron Man
+[2025-09-28 11:33:54,876] 88 root - INFO - Poster fetched successfully for 'Iron Man'
+[2025-09-28 11:33:54,877] 81 root - INFO - Fetching poster for movie: Iron Man 2
+[2025-09-28 11:33:55,360] 88 root - INFO - Poster fetched successfully for 'Iron Man 2'
+[2025-09-28 11:33:55,360] 81 root - INFO - Fetching poster for movie: Avengers: Age of Ultron
+[2025-09-28 11:33:55,879] 88 root - INFO - Poster fetched successfully for 'Avengers: Age of Ultron'
+[2025-09-28 11:33:55,880] 81 root - INFO - Fetching poster for movie: The Avengers
+[2025-09-28 11:33:56,369] 88 root - INFO - Poster fetched successfully for 'The Avengers'
+[2025-09-28 11:33:56,369] 81 root - INFO - Fetching poster for movie: Captain America: Civil War
+[2025-09-28 11:33:56,874] 88 root - INFO - Poster fetched successfully for 'Captain America: Civil War'
+[2025-09-28 11:33:56,874] 52 root - INFO - Top 5 recommendations for 'Iron Man 3': ['Iron Man', 'Iron Man 2', 'Avengers: Age of Ultron', 'The Avengers', 'Captain America: Civil War']
+[2025-09-28 11:33:56,874] 46 root - INFO - Recommendations for 'Iron Man 3': ['Iron Man', 'Iron Man 2', 'Avengers: Age of Ultron', 'The Avengers', 'Captain America: Civil War']
+[2025-09-28 11:34:06,978] 35 root - INFO - Received movie for recommendation: Spider-Man 2
+[2025-09-28 11:34:06,980] 81 root - INFO - Fetching poster for movie: Spider-Man
+[2025-09-28 11:34:07,478] 88 root - INFO - Poster fetched successfully for 'Spider-Man'
+[2025-09-28 11:34:07,478] 81 root - INFO - Fetching poster for movie: Spider-Man 3
+[2025-09-28 11:34:07,955] 88 root - INFO - Poster fetched successfully for 'Spider-Man 3'
+[2025-09-28 11:34:07,956] 81 root - INFO - Fetching poster for movie: Drag Me to Hell
+[2025-09-28 11:34:08,405] 88 root - INFO - Poster fetched successfully for 'Drag Me to Hell'
+[2025-09-28 11:34:08,406] 81 root - INFO - Fetching poster for movie: The Amazing Spider-Man
+[2025-09-28 11:34:08,870] 88 root - INFO - Poster fetched successfully for 'The Amazing Spider-Man'
+[2025-09-28 11:34:08,870] 81 root - INFO - Fetching poster for movie: The Amazing Spider-Man 2
+[2025-09-28 11:34:09,336] 88 root - INFO - Poster fetched successfully for 'The Amazing Spider-Man 2'
+[2025-09-28 11:34:09,336] 52 root - INFO - Top 5 recommendations for 'Spider-Man 2': ['Spider-Man', 'Spider-Man 3', 'Drag Me to Hell', 'The Amazing Spider-Man', 'The Amazing Spider-Man 2']
+[2025-09-28 11:34:09,336] 46 root - INFO - Recommendations for 'Spider-Man 2': ['Spider-Man', 'Spider-Man 3', 'Drag Me to Hell', 'The Amazing Spider-Man', 'The Amazing Spider-Man 2']
+[2025-09-28 11:34:16,590] 35 root - INFO - Received movie for recommendation: Spider-Man 2
+[2025-09-28 11:34:16,593] 81 root - INFO - Fetching poster for movie: Spider-Man
+[2025-09-28 11:34:17,100] 88 root - INFO - Poster fetched successfully for 'Spider-Man'
+[2025-09-28 11:34:17,101] 81 root - INFO - Fetching poster for movie: Spider-Man 3
+[2025-09-28 11:34:17,567] 88 root - INFO - Poster fetched successfully for 'Spider-Man 3'
+[2025-09-28 11:34:17,569] 81 root - INFO - Fetching poster for movie: Drag Me to Hell
+[2025-09-28 11:34:18,032] 88 root - INFO - Poster fetched successfully for 'Drag Me to Hell'
+[2025-09-28 11:34:18,033] 81 root - INFO - Fetching poster for movie: The Amazing Spider-Man
+[2025-09-28 11:34:18,498] 88 root - INFO - Poster fetched successfully for 'The Amazing Spider-Man'
+[2025-09-28 11:34:18,499] 81 root - INFO - Fetching poster for movie: The Amazing Spider-Man 2
+[2025-09-28 11:34:18,969] 88 root - INFO - Poster fetched successfully for 'The Amazing Spider-Man 2'
+[2025-09-28 11:34:18,969] 52 root - INFO - Top 5 recommendations for 'Spider-Man 2': ['Spider-Man', 'Spider-Man 3', 'Drag Me to Hell', 'The Amazing Spider-Man', 'The Amazing Spider-Man 2']
+[2025-09-28 11:34:18,969] 46 root - INFO - Recommendations for 'Spider-Man 2': ['Spider-Man', 'Spider-Man 3', 'Drag Me to Hell', 'The Amazing Spider-Man', 'The Amazing Spider-Man 2']
+[2025-09-28 11:34:25,686] 35 root - INFO - Received movie for recommendation: Cars 2
+[2025-09-28 11:34:25,688] 81 root - INFO - Fetching poster for movie: Cars
+[2025-09-28 11:34:26,118] 88 root - INFO - Poster fetched successfully for 'Cars'
+[2025-09-28 11:34:26,119] 81 root - INFO - Fetching poster for movie: The Good Dinosaur
+[2025-09-28 11:34:27,213] 88 root - INFO - Poster fetched successfully for 'The Good Dinosaur'
+[2025-09-28 11:34:27,214] 81 root - INFO - Fetching poster for movie: A Bug's Life
+[2025-09-28 11:34:27,671] 88 root - INFO - Poster fetched successfully for 'A Bug's Life'
+[2025-09-28 11:34:27,671] 81 root - INFO - Fetching poster for movie: Toy Story 3
+[2025-09-28 11:34:28,158] 88 root - INFO - Poster fetched successfully for 'Toy Story 3'
+[2025-09-28 11:34:28,159] 81 root - INFO - Fetching poster for movie: Toy Story 2
+[2025-09-28 11:34:28,649] 88 root - INFO - Poster fetched successfully for 'Toy Story 2'
+[2025-09-28 11:34:28,649] 52 root - INFO - Top 5 recommendations for 'Cars 2': ['Cars', 'The Good Dinosaur', "A Bug's Life", 'Toy Story 3', 'Toy Story 2']
+[2025-09-28 11:34:28,650] 46 root - INFO - Recommendations for 'Cars 2': ['Cars', 'The Good Dinosaur', "A Bug's Life", 'Toy Story 3', 'Toy Story 2']

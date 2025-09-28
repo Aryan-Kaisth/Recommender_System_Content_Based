@@ -1,0 +1,7 @@
+[2025-09-28 11:28:07,551] 15 root - INFO - Similarity matrix loaded successfully
+[2025-09-28 11:28:07,551] 19 root - INFO - Data ingestion started
+[2025-09-28 11:28:07,551] 21 root - INFO - Reading the data from the respective source
+[2025-09-28 11:28:07,914] 24 root - INFO - Data reading completed
+[2025-09-28 11:28:07,914] 26 root - INFO - Merging the data based on title feature
+[2025-09-28 11:28:08,372] 31 root - INFO - Raw data saved in artifacts
+[2025-09-28 11:28:08,663] 21 root - INFO - Movie data loaded successfully from artifacts/data_ingestion/raw.csv

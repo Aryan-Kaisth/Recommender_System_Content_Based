@@ -1,0 +1,33 @@
+[2025-09-28 11:25:53,983] 15 root - INFO - Similarity matrix loaded successfully
+[2025-09-28 11:25:53,983] 19 root - INFO - Data ingestion started
+[2025-09-28 11:25:53,983] 21 root - INFO - Reading the data from the respective source
+[2025-09-28 11:25:54,305] 24 root - INFO - Data reading completed
+[2025-09-28 11:25:54,305] 26 root - INFO - Merging the data based on title feature
+[2025-09-28 11:25:54,735] 31 root - INFO - Raw data saved in artifacts
+[2025-09-28 11:25:55,033] 21 root - INFO - Movie data loaded successfully from artifacts/data_ingestion/raw.csv
+[2025-09-28 11:26:02,089] 35 root - INFO - Received movie for recommendation: Spider-Man 3
+[2025-09-28 11:26:02,092] 81 root - INFO - Fetching poster for movie: Spider-Man 2
+[2025-09-28 11:26:02,795] 88 root - INFO - Poster fetched successfully for 'Spider-Man 2'
+[2025-09-28 11:26:02,795] 81 root - INFO - Fetching poster for movie: Spider-Man
+[2025-09-28 11:26:03,500] 88 root - INFO - Poster fetched successfully for 'Spider-Man'
+[2025-09-28 11:26:03,501] 81 root - INFO - Fetching poster for movie: Arachnophobia
+[2025-09-28 11:26:03,981] 88 root - INFO - Poster fetched successfully for 'Arachnophobia'
+[2025-09-28 11:26:03,981] 81 root - INFO - Fetching poster for movie: The Amazing Spider-Man
+[2025-09-28 11:26:04,345] 88 root - INFO - Poster fetched successfully for 'The Amazing Spider-Man'
+[2025-09-28 11:26:04,345] 81 root - INFO - Fetching poster for movie: The Amazing Spider-Man 2
+[2025-09-28 11:26:04,883] 88 root - INFO - Poster fetched successfully for 'The Amazing Spider-Man 2'
+[2025-09-28 11:26:04,884] 52 root - INFO - Top 5 recommendations for 'Spider-Man 3': ['Spider-Man 2', 'Spider-Man', 'Arachnophobia', 'The Amazing Spider-Man', 'The Amazing Spider-Man 2']
+[2025-09-28 11:26:04,884] 46 root - INFO - Recommendations for 'Spider-Man 3': ['Spider-Man 2', 'Spider-Man', 'Arachnophobia', 'The Amazing Spider-Man', 'The Amazing Spider-Man 2']
+[2025-09-28 11:26:16,685] 35 root - INFO - Received movie for recommendation: The Dark Knight Rises
+[2025-09-28 11:26:16,688] 81 root - INFO - Fetching poster for movie: Batman Returns
+[2025-09-28 11:26:17,097] 88 root - INFO - Poster fetched successfully for 'Batman Returns'
+[2025-09-28 11:26:17,098] 81 root - INFO - Fetching poster for movie: The Dark Knight
+[2025-09-28 11:26:17,588] 88 root - INFO - Poster fetched successfully for 'The Dark Knight'
+[2025-09-28 11:26:17,589] 81 root - INFO - Fetching poster for movie: Batman Forever
+[2025-09-28 11:26:17,945] 88 root - INFO - Poster fetched successfully for 'Batman Forever'
+[2025-09-28 11:26:17,946] 81 root - INFO - Fetching poster for movie: Batman
+[2025-09-28 11:26:18,343] 88 root - INFO - Poster fetched successfully for 'Batman'
+[2025-09-28 11:26:18,343] 81 root - INFO - Fetching poster for movie: Batman Begins
+[2025-09-28 11:26:18,777] 88 root - INFO - Poster fetched successfully for 'Batman Begins'
+[2025-09-28 11:26:18,777] 52 root - INFO - Top 5 recommendations for 'The Dark Knight Rises': ['Batman Returns', 'The Dark Knight', 'Batman Forever', 'Batman', 'Batman Begins']
+[2025-09-28 11:26:18,777] 46 root - INFO - Recommendations for 'The Dark Knight Rises': ['Batman Returns', 'The Dark Knight', 'Batman Forever', 'Batman', 'Batman Begins']
